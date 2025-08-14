@@ -1,0 +1,508 @@
+{
+    "meta": {
+      "name": "TaskMaster Dark Dashboard DS",
+      "version": "1.0.0",
+      "source": "design.png analysis",
+      "theme": "dark",
+      "notes": "Hex values and effects chosen to match screenshot visually and ensure accessible contrast on dark backgrounds."
+    },
+    "palette": {
+      "background": {
+        "base": "#0E1424",
+        "elevated1": "#121A2C",
+        "elevated2": "#1A2336",
+        "elevated3": "#212C44",
+        "pageGradient": "linear-gradient(180deg, #10182A 0%, #0B1020 100%)"
+      },
+      "surface": {
+        "card": "#151D30",
+        "cardAlt": "#1A2336",
+        "popover": "#1F2A45",
+        "borderSubtle": "#232F4B",
+        "borderStrong": "#2D3B59",
+        "divider": "#23304A"
+      },
+      "text": {
+        "primary": "#E6EEF9",
+        "secondary": "#AEB9D2",
+        "muted": "#8DA0C6",
+        "disabled": "#6B7CA2",
+        "inverse": "#0E1424",
+        "success": "#BFF4CF",
+        "warning": "#FFE7A3",
+        "danger": "#FFD0D0"
+      },
+      "brand": {
+        "primary": "#3B82F6",
+        "primaryHover": "#2563EB",
+        "primaryActive": "#1D4ED8"
+      },
+      "semantic": {
+        "success": "#22C55E",
+        "warning": "#F59E0B",
+        "danger": "#EF4444",
+        "info": "#38BDF8",
+        "accent": "#8B5CF6"
+      },
+      "charts": {
+        "lineVisitors": "#3B82F6",
+        "lineOccupants": "#FACC15",
+        "axis": "#8FA1C7",
+        "grid": "#2A3654",
+        "fillArea": "rgba(59,130,246,0.12)",
+        "tooltipBg": "#10182A",
+        "tooltipBorder": "#2D3B59",
+        "tooltipText": "#E6EEF9"
+      },
+      "icons": {
+        "default": "#AEB9D2",
+        "active": "#E6EEF9",
+        "muted": "#6B7CA2",
+        "positive": "#22C55E",
+        "negative": "#EF4444",
+        "attention": "#F59E0B"
+      },
+      "statusDots": {
+        "online": "#22C55E",
+        "delayed": "#F59E0B",
+        "offline": "#EF4444"
+      },
+      "shadow": {
+        "ambient": "rgba(0,0,0,0.45)",
+        "key": "rgba(0,0,0,0.60)"
+      }
+    },
+    "typography": {
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji",
+      "scale": {
+        "h1": {"size": "28px", "weight": 700, "lineHeight": "36px", "letterSpacing": "-0.01em"},
+        "h2": {"size": "20px", "weight": 700, "lineHeight": "28px"},
+        "h3": {"size": "16px", "weight": 600, "lineHeight": "24px"},
+        "titleSm": {"size": "14px", "weight": 600, "lineHeight": "20px"},
+        "body": {"size": "14px", "weight": 400, "lineHeight": "22px"},
+        "caption": {"size": "12px", "weight": 500, "lineHeight": "16px"},
+        "mono": {"family": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace", "size": "12px", "weight": 500}
+      },
+      "hierarchyColors": {
+        "title": "#E6EEF9",
+        "subtitle": "#AEB9D2",
+        "caption": "#8DA0C6",
+        "numbersEmphasis": "#E6EEF9"
+      },
+      "contrast": {
+        "textOnBase": 11.2,
+        "textOnCard": 10.6,
+        "mutedOnBase": 5.1,
+        "disabledOnBase": 3.4
+      }
+    },
+    "radii": {
+      "xs": "6px",
+      "sm": "8px",
+      "md": "12px",
+      "lg": "16px",
+      "xl": "20px",
+      "circular": "9999px"
+    },
+    "shadows": {
+      "sm": "0 1px 2px rgba(0,0,0,0.40), 0 1px 1px rgba(0,0,0,0.20)",
+      "md": "0 4px 12px rgba(0,0,0,0.45)",
+      "lg": "0 10px 30px rgba(0,0,0,0.55)",
+      "focusRing": "0 0 0 3px rgba(59,130,246,0.35)"
+    },
+    "transitions": {
+      "duration": { "fast": "120ms", "base": "180ms", "slow": "280ms" },
+      "easing": { "standard": "cubic-bezier(0.2, 0, 0, 1)", "emphasized": "cubic-bezier(0.2, 0, 0, 1.2)" }
+    },
+    "elementStyling": {
+      "appShell": {
+        "background": "linear-gradient(180deg, #10182A 0%, #0B1020 100%)",
+        "textColor": "#E6EEF9",
+        "selectors": [ "body", ".app-shell", "main.app-main" ]
+      },
+      "sidebar": {
+        "background": "#0F172A",
+        "borderRight": "1px solid #23304A",
+        "text": { "primary": "#E6EEF9", "secondary": "#AEB9D2", "muted": "#6B7CA2" },
+        "icons": { "default": "#AEB9D2", "active": "#E6EEF9" },
+        "sectionHeading": { "color": "#8DA0C6", "transform": "uppercase", "letterSpacing": "0.04em" },
+        "selectors": [ ".sidebar", "nav.sidebar" ],
+        "states": {
+          "hover": { "itemBg": "#121A2C", "icon": "#E6EEF9", "text": "#E6EEF9" },
+          "active": { "itemBg": "#121A2C", "leftAccent": "#3B82F6", "icon": "#E6EEF9", "text": "#E6EEF9" },
+          "focus": { "outline": "2px solid #3B82F6", "outlineOffset": "2px" }
+        }
+      },
+      "topbar": {
+        "background": "transparent",
+        "selectors": [ ".topbar", "header.app-header" ],
+        "icons": { "avatarBg": "#1A2336", "badgeBg": "#EF4444", "badgeText": "#FFFFFF" }
+      },
+      "cards": {
+        "container": {
+          "background": "#151D30",
+          "gradient": "none",
+          "border": "1px solid #232F4B",
+          "shadow": "0 10px 30px rgba(0,0,0,0.55)",
+          "radius": "16px",
+          "padding": "16px 20px",
+          "selectors": [ ".card", ".dashboard-card", ".stat-card" ],
+          "states": {
+            "hover": { "background": "#18223A", "border": "1px solid #2D3B59", "shadow": "0 12px 36px rgba(0,0,0,0.60)" },
+            "active": { "background": "#1A2742" },
+            "focus": { "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+          }
+        },
+        "header": {
+          "title": { "color": "#AEB9D2" },
+          "subtitle": { "color": "#8DA0C6" },
+          "selectors": [ ".card .card-header", ".dashboard-card .header" ]
+        },
+        "content": {
+          "textPrimary": "#E6EEF9",
+          "textSecondary": "#AEB9D2",
+          "selectors": [ ".card .card-content", ".stat-card .value", ".stat-card .delta" ]
+        },
+        "icons": {
+          "fill": "#E6EEF9",
+          "background": "none",
+          "containerBg": "transparent",
+          "selectors": [ ".card .icon", ".stat-card .icon" ]
+        }
+      },
+      "buttons": {
+        "primary": {
+          "background": "linear-gradient(180deg, #3B82F6 0%, #2563EB 100%)",
+          "text": "#FFFFFF",
+          "icon": "#FFFFFF",
+          "border": "1px solid #2B6EEB",
+          "shadow": "0 4px 12px rgba(59,130,246,0.35)",
+          "radius": "10px",
+          "selectors": [ ".btn-primary", ".MuiButton-containedPrimary" ],
+          "states": {
+            "hover": { "background": "linear-gradient(180deg, #4C8FF7 0%, #2B6EEB 100%)", "shadow": "0 6px 16px rgba(59,130,246,0.45)" },
+            "active": { "background": "linear-gradient(180deg, #2F6DE8 0%, #1D4ED8 100%)", "transform": "translateY(0.5px)" },
+            "disabled": { "background": "#23304A", "text": "#6B7CA2", "icon": "#6B7CA2", "border": "1px solid #23304A", "shadow": "none" },
+            "focus": { "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+          }
+        },
+        "secondary": {
+          "background": "#1A2336",
+          "text": "#E6EEF9",
+          "icon": "#AEB9D2",
+          "border": "1px solid #2D3B59",
+          "radius": "10px",
+          "selectors": [ ".btn-secondary", ".MuiButton-outlined" ],
+          "states": {
+            "hover": { "background": "#212C44", "border": "1px solid #3A4C75" },
+            "active": { "background": "#1C2844", "border": "1px solid #3B82F6" },
+            "disabled": { "background": "#10182A", "text": "#6B7CA2", "border": "1px solid #23304A" },
+            "focus": { "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+          }
+        },
+        "iconButton": {
+          "background": "transparent",
+          "icon": "#AEB9D2",
+          "border": "1px solid transparent",
+          "radius": "8px",
+          "selectors": [ ".icon-button", ".MuiIconButton-root" ],
+          "states": {
+            "hover": { "background": "#121A2C", "icon": "#E6EEF9", "border": "1px solid #23304A" },
+            "active": { "background": "#1A2336", "icon": "#E6EEF9" },
+            "focus": { "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+          }
+        }
+      },
+      "badges": {
+        "deltaPositive": {
+          "background": "rgba(34,197,94,0.12)",
+          "text": "#22C55E",
+          "border": "1px solid rgba(34,197,94,0.35)",
+          "selectors": [ ".delta-positive", ".badge-positive" ]
+        },
+        "deltaNegative": {
+          "background": "rgba(239,68,68,0.12)",
+          "text": "#EF4444",
+          "border": "1px solid rgba(239,68,68,0.35)",
+          "selectors": [ ".delta-negative", ".badge-negative" ]
+        }
+      },
+      "navItems": {
+        "item": {
+          "background": "transparent",
+          "text": "#AEB9D2",
+          "icon": "#AEB9D2",
+          "activeIndicator": "#3B82F6",
+          "selectors": [ ".sidebar .nav-item" ],
+          "states": {
+            "hover": { "background": "#121A2C", "text": "#E6EEF9", "icon": "#E6EEF9" },
+            "active": { "background": "#121A2C", "text": "#E6EEF9", "icon": "#E6EEF9", "leftBorder": "3px solid #3B82F6" }
+          }
+        }
+      },
+      "charts": {
+        "line": {
+          "background": "#121A2C",
+          "border": "1px solid #23304A",
+          "shadow": "0 10px 30px rgba(0,0,0,0.55)",
+          "radius": "16px",
+          "selectors": [ ".chart-card", ".line-chart" ],
+          "series": {
+            "visitors": { "stroke": "#3B82F6", "strokeWidth": 3, "point": "#3B82F6", "area": "rgba(59,130,246,0.12)" },
+            "occupants": { "stroke": "#FACC15", "strokeWidth": 3, "point": "#FACC15", "area": "rgba(250,204,21,0.08)" }
+          },
+          "axes": { "label": "#8FA1C7", "ticks": "#8FA1C7", "grid": "#2A3654" },
+          "states": { "hover": { "background": "#16203A" } }
+        },
+        "donut": {
+          "background": "#151D30",
+          "border": "1px solid #232F4B",
+          "radius": "16px",
+          "selectors": [ ".donut-chart" ],
+          "ring": { "thickness": 14, "gap": 2, "success": "#22C55E", "track": "#23304A" },
+          "centerText": { "color": "#E6EEF9" }
+        },
+        "legend": {
+          "text": "#AEB9D2",
+          "dotOnline": "#22C55E",
+          "dotDelayed": "#F59E0B",
+          "dotOffline": "#EF4444",
+          "selectors": [ ".chart-legend", ".status-legend" ]
+        },
+        "tooltip": {
+          "background": "#10182A",
+          "border": "1px solid #2D3B59",
+          "text": "#E6EEF9",
+          "shadow": "0 8px 20px rgba(0,0,0,0.55)"
+        }
+      },
+      "tables": {
+        "background": "#121A2C",
+        "rowHover": "#16203A",
+        "headerText": "#AEB9D2",
+        "cellText": "#E6EEF9",
+        "border": "1px solid #23304A",
+        "selectors": [ "table", ".MuiTable-root" ]
+      },
+      "inputs": {
+        "background": "#10182A",
+        "border": "1px solid #23304A",
+        "text": "#E6EEF9",
+        "placeholder": "#6B7CA2",
+        "selectors": [ "input", "select", "textarea", ".MuiInputBase-root" ],
+        "states": {
+          "hover": { "border": "1px solid #2D3B59" },
+          "focus": { "border": "1px solid #3B82F6", "ring": "0 0 0 3px rgba(59,130,246,0.35)" },
+          "disabled": { "background": "#0F172A", "text": "#6B7CA2", "border": "1px solid #1B2438" }
+        }
+      },
+      "tooltips": {
+        "background": "#10182A",
+        "text": "#E6EEF9",
+        "border": "1px solid #2D3B59",
+        "shadow": "0 8px 20px rgba(0,0,0,0.55)",
+        "selectors": [ ".tooltip", ".MuiTooltip-tooltip" ]
+      },
+      "statusDots": {
+        "online": { "size": 8, "color": "#22C55E", "selectors": [ ".status-dot.online" ] },
+        "delayed": { "size": 8, "color": "#F59E0B", "selectors": [ ".status-dot.delayed" ] },
+        "offline": { "size": 8, "color": "#EF4444", "selectors": [ ".status-dot.offline" ] }
+      }
+    },
+    "componentStates": {
+      "card": {
+        "default": { "background": "#151D30", "border": "#232F4B", "shadow": "0 10px 30px rgba(0,0,0,0.55)" },
+        "hover": { "background": "#18223A", "border": "#2D3B59", "shadow": "0 12px 36px rgba(0,0,0,0.60)" },
+        "active": { "background": "#1A2742" },
+        "disabled": { "background": "#10182A", "border": "#1B2438", "content": "#6B7CA2" },
+        "focus": { "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+      },
+      "buttonPrimary": {
+        "default": { "bg": "linear-gradient(180deg, #3B82F6 0%, #2563EB 100%)", "text": "#FFFFFF", "border": "#2B6EEB" },
+        "hover": { "bg": "linear-gradient(180deg, #4C8FF7 0%, #2B6EEB 100%)" },
+        "active": { "bg": "linear-gradient(180deg, #2F6DE8 0%, #1D4ED8 100%)" },
+        "disabled": { "bg": "#23304A", "text": "#6B7CA2", "border": "#23304A" },
+        "focus": { "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+      },
+      "buttonSecondary": {
+        "default": { "bg": "#1A2336", "text": "#E6EEF9", "border": "#2D3B59" },
+        "hover": { "bg": "#212C44", "border": "#3A4C75" },
+        "active": { "bg": "#1C2844", "border": "#3B82F6" },
+        "disabled": { "bg": "#10182A", "text": "#6B7CA2", "border": "#23304A" },
+        "focus": { "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+      },
+      "iconButton": {
+        "default": { "bg": "transparent", "icon": "#AEB9D2", "border": "transparent" },
+        "hover": { "bg": "#121A2C", "icon": "#E6EEF9", "border": "#23304A" },
+        "active": { "bg": "#1A2336", "icon": "#E6EEF9" },
+        "disabled": { "bg": "transparent", "icon": "#6B7CA2", "border": "transparent" },
+        "focus": { "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+      },
+      "navItem": {
+        "default": { "bg": "transparent", "text": "#AEB9D2", "icon": "#AEB9D2" },
+        "hover": { "bg": "#121A2C", "text": "#E6EEF9", "icon": "#E6EEF9" },
+        "active": { "bg": "#121A2C", "text": "#E6EEF9", "icon": "#E6EEF9", "indicator": "#3B82F6" },
+        "focus": { "outline": "2px solid #3B82F6" }
+      },
+      "input": {
+        "default": { "bg": "#10182A", "border": "#23304A", "text": "#E6EEF9", "placeholder": "#6B7CA2" },
+        "hover": { "border": "#2D3B59" },
+        "focus": { "border": "#3B82F6", "ring": "0 0 0 3px rgba(59,130,246,0.35)" },
+        "disabled": { "bg": "#0F172A", "border": "#1B2438", "text": "#6B7CA2" }
+      },
+      "chartLine": {
+        "default": { "grid": "#2A3654", "axis": "#8FA1C7", "bg": "#121A2C", "border": "#23304A" },
+        "hover": { "bg": "#16203A" },
+        "series": { "visitors": "#3B82F6", "occupants": "#FACC15" },
+        "pointHover": { "halo": "0 0 0 4px rgba(59,130,246,0.25)" }
+      },
+      "donut": {
+        "default": { "ringSuccess": "#22C55E", "track": "#23304A", "centerText": "#E6EEF9" },
+        "hover": { "ringGlow": "0 0 0 6px rgba(34,197,94,0.18)" }
+      }
+    },
+    "selectors": {
+      "cards": [".card", ".dashboard-card", ".stat-card"],
+      "buttonsPrimary": [".btn-primary", ".MuiButton-containedPrimary"],
+      "buttonsSecondary": [".btn-secondary", ".MuiButton-outlined"],
+      "iconButtons": [".icon-button", ".MuiIconButton-root"],
+      "sidebarNav": [".sidebar .nav-item"],
+      "chartsLine": [".line-chart", ".chart-card .line"],
+      "chartsDonut": [".donut-chart"],
+      "statusLegend": [".status-legend", ".chart-legend"]
+    },
+    "visualEffects": {
+      "shadowsAppliedTo": [
+        { "elements": ["cards.container", "charts.line", "tooltips"], "shadow": "lg" },
+        { "elements": ["buttons.primary"], "shadow": "0 4px 12px rgba(59,130,246,0.35)" }
+      ],
+      "gradientsAppliedTo": [
+        { "elements": ["appShell.background"], "gradient": "pageGradient" },
+        { "elements": ["buttons.primary"], "gradient": "linear-gradient(180deg, #3B82F6 0%, #2563EB 100%)" }
+      ],
+      "radiiAppliedTo": [
+        { "elements": ["cards", "charts.line", "charts.donut"], "radius": "16px" },
+        { "elements": ["buttons"], "radius": "10px" },
+        { "elements": ["statusDots"], "radius": "circular" }
+      ],
+      "hoverAnimations": [
+        { "elements": ["cards.container"], "transition": "background, border, box-shadow", "duration": "180ms" },
+        { "elements": ["buttons.primary", "buttons.secondary", "iconButtons"], "transition": "background, box-shadow, border", "duration": "180ms" }
+      ],
+      "focusIndicators": [
+        { "elements": ["buttons", "cards", "inputs", "navItems"], "ring": "0 0 0 3px rgba(59,130,246,0.35)" }
+      ]
+    },
+    "colorPlacementMap": {
+      "card": {
+        "background": "#151D30",
+        "border": "#232F4B",
+        "contentTextPrimary": "#E6EEF9",
+        "contentTextSecondary": "#AEB9D2",
+        "iconFill": "#E6EEF9",
+        "iconContainer": "transparent",
+        "shadow": "0 10px 30px rgba(0,0,0,0.55)"
+      },
+      "buttonPrimary": {
+        "background": "linear-gradient(180deg, #3B82F6 0%, #2563EB 100%)",
+        "text": "#FFFFFF",
+        "icon": "#FFFFFF",
+        "border": "#2B6EEB",
+        "hoverBackground": "linear-gradient(180deg, #4C8FF7 0%, #2B6EEB 100%)",
+        "activeBackground": "linear-gradient(180deg, #2F6DE8 0%, #1D4ED8 100%)",
+        "shadow": "0 4px 12px rgba(59,130,246,0.35)"
+      },
+      "buttonSecondary": {
+        "background": "#1A2336",
+        "text": "#E6EEF9",
+        "icon": "#AEB9D2",
+        "border": "#2D3B59",
+        "hoverBackground": "#212C44",
+        "activeBackground": "#1C2844"
+      },
+      "icons": {
+        "defaultFill": "#AEB9D2",
+        "activeFill": "#E6EEF9",
+        "containers": "transparent",
+        "backgrounds": "none"
+      },
+      "textHierarchy": {
+        "h1/h2": "#E6EEF9",
+        "h3/title": "#AEB9D2",
+        "caption": "#8DA0C6",
+        "muted": "#6B7CA2"
+      },
+      "backgroundGradients": {
+        "page": "linear-gradient(180deg, #10182A 0%, #0B1020 100%)",
+        "cards": "none",
+        "icons": "none"
+      },
+      "bordersVsFills": {
+        "borders": ["#232F4B", "#2D3B59"],
+        "fills": ["#151D30", "#1A2336", "#121A2C"]
+      }
+    },
+    "statesDetails": {
+      "hoverVariations": {
+        "cardBackgroundDelta": "+3 brightness",
+        "primaryButtonBackgroundDelta": "+6 on start, +4 on end",
+        "secondaryButtonBackgroundDelta": "+4 brightness",
+        "iconButtonBg": "#121A2C"
+      },
+      "shadowSpecs": {
+        "cards": "0 10px 30px rgba(0,0,0,0.55)",
+        "cardsHover": "0 12px 36px rgba(0,0,0,0.60)",
+        "tooltip": "0 8px 20px rgba(0,0,0,0.55)"
+      },
+      "borders": {
+        "default": "#232F4B",
+        "hover": "#2D3B59",
+        "focus": "#3B82F6"
+      }
+    },
+    "contexts": {
+      "dashboardStatCards": {
+        "selectors": [".stat-card", ".dashboard .stat-card"],
+        "rules": {
+          "cardBackground": "#151D30",
+          "miniChartBars": "#3B82F6",
+          "deltaPositive": "#22C55E",
+          "deltaNegative": "#EF4444",
+          "label": "#8DA0C6",
+          "value": "#E6EEF9"
+        }
+      },
+      "healthOverviewCard": {
+        "selectors": [".health-card", ".donut-chart"],
+        "rules": {
+          "ringColor": "#22C55E",
+          "ringTrack": "#23304A",
+          "centerText": "#E6EEF9",
+          "legendOnline": "#22C55E",
+          "legendDelayed": "#F59E0B",
+          "legendOffline": "#EF4444"
+        }
+      },
+      "navigation": {
+        "selectors": [".sidebar nav", ".sidebar .nav-item"],
+        "rules": {
+          "activeItemBg": "#121A2C",
+          "activeIndicator": "#3B82F6",
+          "iconDefault": "#AEB9D2",
+          "iconActive": "#E6EEF9",
+          "textDefault": "#AEB9D2",
+          "textActive": "#E6EEF9"
+        }
+      }
+    },
+    "doNotRules": [
+      "Do not apply card/container gradients to icons. Icons must remain solid with 'icons.default' or 'icons.active'.",
+      "Do not use primary button gradient on text elements. Text colors must come from 'text' tokens.",
+      "Do not place shadows on inner content (e.g., numbers, labels). Shadows are only for containers, tooltips, and elevated surfaces.",
+      "Do not use status colors (online/delayed/offline) for general text; they are reserved for status dots/legend and inline status badges.",
+      "Do not use border colors as background fills. Borders: '#232F4B' or '#2D3B59'; Fills: card/surface tokens.",
+      "Do not round charts independently of their cards; charts inherit card radius '16px'.",
+      "Do not apply focus rings in addition to shadows on hover for buttons; show ring only on keyboard focus.",
+      "Do not use warning/danger colors for interactive hover states; hovers should use brand or neutral surface deltas."
+    ]
+  }
